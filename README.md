@@ -58,7 +58,5 @@ Dice and IoU are returned as fractions; HD95 and ASSD are reported in resized-im
 - `utils/losses.py`: reliability weights and segmentation losses
 - `test.py`: evaluation and mask export
 
-## Citation
 
-Please cite the accompanying manuscript when using this work. The final bibliographic information will be added after publication.
 
