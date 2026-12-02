@@ -1,0 +1,2 @@
+image,mask,patient_id
+images/example_001.jpg,masks/example_001.png,example_patient_001
